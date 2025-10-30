@@ -1,0 +1,26 @@
+/* style.css */
+
+@import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css');
+
+body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 2rem; }
+
+.result { margin-top: 1rem; padding: 1rem; border-radius: 0.5rem; }
+
+.correct { background-color: #d4edda; border: 1px solid #c3e6cb; color: #155724; }
+
+.incorrect { background-color: #f8d7da; border: 1px solid #1a1616; color: #721c24; }
+
+.summary { text-align: center; margin-top: 2rem; }
+
+.summary h2 { margin-bottom: 1rem; }
+
+.summary-item { border-top: 1px solid #dee2e6; padding-top: 1rem; margin-top: 1rem; }
+
+.summary-item.correct { border-left: 5px solid #198754; padding-left: 1rem; }
+
+.summary-item.incorrect { border-left: 5px solid #dc3545; padding-left: 1rem; }
+
+.option-item.option-success .form-check-input:checked{ background-color: var(--bs-success); border-color: var(--bs-success);}
+.option-item.option-success .form-check-label{ color: var(--bs-success);}
+.option-item.option-danger .form-check-input:checked{ background-color: var(--bs-danger); border-color: var(--bs-danger);}
+.option-item.option-danger .form-check-label{ color: var(--bs-danger);}
